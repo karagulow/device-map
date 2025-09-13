@@ -1,0 +1,112 @@
+[
+	{
+		"id": "device1",
+		"name": "Basic Sensor",
+		"lat": 55.7558,
+		"lon": 37.6173,
+		"model": "basic",
+		"status": "on",
+		"children": [
+			{
+				"id": "child1-1",
+				"name": "Child Mini",
+				"lat": 55.756,
+				"lon": 37.6175,
+				"model": "basic",
+				"status": "on"
+			},
+			{
+				"id": "child1-2",
+				"name": "Child Nano",
+				"lat": 55.7556,
+				"lon": 37.6171,
+				"model": "basic",
+				"status": "off"
+			}
+		]
+	},
+	{
+		"id": "device2",
+		"name": "Advanced Tracker",
+		"lat": 55.76,
+		"lon": 37.62,
+		"model": "advanced",
+		"status": "off"
+	},
+	{
+		"id": "device3",
+		"name": "Special Monitor",
+		"lat": 55.75,
+		"lon": 37.61,
+		"model": "special",
+		"status": "on",
+		"children": [
+			{
+				"id": "child3-1",
+				"name": "Sub Special",
+				"lat": 55.7502,
+				"lon": 37.6102,
+				"model": "special",
+				"status": "on"
+			}
+		]
+	},
+	{
+		"id": "device4",
+		"name": "Basic Relay",
+		"lat": 55.745,
+		"lon": 37.625,
+		"model": "basic",
+		"status": "off"
+	},
+	{
+		"id": "draggable",
+		"name": "Draggable Advanced",
+		"lat": 55.758,
+		"lon": 37.615,
+		"model": "advanced",
+		"status": "on"
+	},
+	{
+		"id": "device6",
+		"name": "Special Hub",
+		"lat": 55.752,
+		"lon": 37.618,
+		"model": "special",
+		"status": "off",
+		"children": [
+			{
+				"id": "child6-1",
+				"name": "Hub Child",
+				"lat": 55.7521,
+				"lon": 37.6182,
+				"model": "special",
+				"status": "off"
+			},
+			{
+				"id": "child6-2",
+				"name": "Hub Mini",
+				"lat": 55.7519,
+				"lon": 37.6178,
+				"model": "special",
+				"status": "on"
+			}
+		]
+	},
+	{
+		"id": "device7",
+		"name": "Basic Node",
+		"lat": 55.757,
+		"lon": 37.622,
+		"model": "basic",
+		"status": "on"
+	},
+	{
+		"id": "device8",
+		"name": "Advanced Sensor",
+		"lat": 55.753,
+		"lon": 37.612,
+		"model": "advanced",
+		"status": "off"
+	}
+]
